@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ================================
+       CONFIGURACIÓN BÁSICA DEL SITIO
+       Incluye metadatos, título y enlace a estilos CSS
+  =================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiosco Aguas del Tequendama</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ================================
+       FONDO DECORATIVO DEL SITIO
+       Se maneja con CSS para estilo visual
+  =================================== -->
+  <div class="background"></div>
+
+  <!-- ================================
+       ENCABEZADO CON LOGO DE LA EMPRESA
+       Muestra la imagen institucional
+  =================================== -->
+  <header>
+    <img src="img/logo.png" alt="Logo Aguas del Tequendama" class="logo" />
+  </header>
+
+  <!-- ================================
+       MENÚ PRINCIPAL DEL KIOSCO DIGITAL
+       Disposición en cuadrícula con las opciones disponibles
+  =================================== -->
+  <main class="menu-grid">
+    
+    <!--  Opción 1: Consultar Factura -->
+    <div class="option">
+      <a 
+        href="https://aguasdeltequendama-portalpagos.amerika-e.com:11443/viewInvoices/eyJpdiI6Im05XC9TejhxSjJIZUhnMkw4bjBcLzhVUT09IiwidmFsdWUiOiJjcDNYK0JXc2lOU0VuM1ltWFdCRG1nPT0iLCJtYWMiOiI3MDY5YzMxZWNiODM1OGVlOTcwMWUyMGNmNjBkNTQwMzkxMDdlZjc0N2UzNDEyYmZlNzFhM2NkMjg5ODQ2Nzk1In0=?_token=waIyxLePsfO3FGFwqIeP4YikU1CMsJkCBfU6Dkhm&search=1000231&g-recaptcha-response=03AL8dmw9TBrOwSAU1QSNBjeIZ_zx5JFjYmFSelech2S9rnfk-t1JevErZoFlQ_685qWzmC5Clm4_4Ps4PrjzfNxkYEMU07ZzaPupKa4JK_1X1r4xaS9u8HVJfKFehMEaHTP_EAeStrye9Uta_Mp2Spkz9QScrLr8OWKzPgJbUYBAVpm6MD2CUfuEP9JEGa0kyTHpA5DxQsdNB_3WPvxe0B3WJW0-Cw8oY45hU4xEkyT2lv45zFZHkleTYg0a3qSiabdhGENyVCf5R6wvcywOyJ0NTxjRc8BMeAB4IGqEU6s9ds3yb_A8WjPTph2VqnUT5STQFpPldz7rR5pHmpimksyFyZUUPxjMWbinjqJWNWZUc1o-1j6vZUDN_tN5mw44EILauyBZyhK5HQN5Rkn6Q5O3wMmA141HBk_ymf59nzhhUk_j1bhNHi1RImC5TKXg9z7l8GtnWkLcMSMwpmxbxwdiHD9CF3sIFScG6LZpZi-jUI5DBxXsT-44r10kY6TRiPCE4ChdEMDgZraW4NJFrA9_hadTQL86nw2qwRhYA-eYwzmk2qBU0c2Bi8jMHxHwGCdEq2_9Mg99e#no-back-button" 
+        target="_blank"
+        onclick="abrirTeclado()"
+      >
+        <img src="img/factura.png" alt="Factura" />
+        <span>Consultar Factura</span>
+      </a>
+    </div>
+    <!--  Opción 2: Consultar PQRS -->
+    <div class="option">
+      <a href="pqrs.html">
+        <img src="img/pqrs.png" alt="PQRS" />
+        <span>Consultar PQRS</span>
+      </a>
+    </div>
+
+    <!--  Opción 3: Calificar Atención -->
+    <!-- NOTA: esta opción tiene la clase "wide" para ocupar más espacio en la cuadrícula -->
+    <div class="option wide">
+      <a href="calificaciones.html">
+        <img src="img/calificar.png" alt="Calificar" />
+        <span>Calificar Atención</span>
+      </a>
+    </div>
+
+  </main>
+</body>
+</html>

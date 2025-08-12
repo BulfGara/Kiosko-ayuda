@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =====================================
+       CONFIGURACIÓN INICIAL DEL DOCUMENTO
+       - Define que el archivo es HTML5
+       - Idioma configurado en español (lang="es")
+       - Codificación UTF-8 para caracteres especiales
+       - Configuración responsive para móviles
+       - Título de la página y conexión al CSS
+  ===================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consulte su PQRS</title>
+  <link rel="stylesheet" href="pqrs.css" />
+</head>
+
+<body>
+  <!-- =====================================
+       ENCABEZADO DE LA PÁGINA
+       - Muestra el logo de la empresa
+       - Contiene el título principal “Consulte su PQRS”
+  ===================================== -->
+  <header>
+    <img src="img/logo.png" alt="Logo Aguas del Tequendama" class="logo" />
+    <h1 style="color: #1F3F94;">Consulte su PQRS</h1>
+  </header>
+
+  <!-- =====================================
+       CUERPO PRINCIPAL (MAIN)
+       - Incluye el formulario y teclado para ingresar el número de radicado
+  ===================================== -->
+  <main>
+    <div class="contenedor">
+      
+      <!-- Campo de texto y etiqueta para ingresar el número de radicado -->
+      <label for="cuenta" style="color: #1F3F94;">Ingrese su numero de radicado:</label>
+      <input type="text" id="cuenta" readonly maxlength="7" />
+
+      <!-- =====================================
+           TECLADO NUMÉRICO
+           - Cada botón llama a la función presionar() enviando un número
+           - Botón “⌫” borra el último dígito
+      ===================================== -->
+      <div class="teclado">
+        <button onclick="presionar('1')">1</button>
+        <button onclick="presionar('2')">2</button>
+        <button onclick="presionar('3')">3</button><br/>
+        <button onclick="presionar('4')">4</button>
+        <button onclick="presionar('5')">5</button>
+        <button onclick="presionar('6')">6</button><br/>
+        <button onclick="presionar('7')">7</button>
+        <button onclick="presionar('8')">8</button>
+        <button onclick="presionar('9')">9</button><br/>
+        <button onclick="borrar()">⌫</button>
+        <button onclick="presionar('0')">0</button>
+      </div>
+
+      <!-- =====================================
+           BOTONES DE ACCIÓN
+           - “Aceptar”: procesará el número de radicado
+           - “Cancelar”: regresará al menú principal
+      ===================================== -->
+      <div class="botones">
+        <button onclick="aceptar()">Aceptar</button>
+        <button onclick="cancelar()">Cancelar</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- =====================================
+       ARCHIVO JAVASCRIPT
+       - Contiene la lógica del teclado y validación del formulario
+  ===================================== -->
+  <script src="pqrs.js"></script>
+
+  <!-- =====================================
+       MODAL DE ADVERTENCIA
+       - Se usa para mostrar mensajes al usuario (ej. campo vacío)
+       - Incluye un botón para cerrarlo
+  ===================================== -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <p id="modal-text">Mensaje de advertencia</p>
+      <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =====================================
+       METADATOS BÁSICOS
+       - Codificación UTF-8 para caracteres especiales
+       - Configuración responsive con viewport
+       - Título de la página
+       - Enlace al archivo de estilos factura.css
+  ===================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consulte su Factura</title>
+  <link rel="stylesheet" href="factura.css" />
+</head>
+
+<body>
+  <!-- =====================================
+       ENCABEZADO
+       - Contiene el logo de la empresa y título de la página
+  ===================================== -->
+  <header>
+    <img src="img/logo.png" alt="Logo Aguas del Tequendama" class="logo" />
+    <h1>Consulta de Factura</h1>
+  </header>
+
+  <!-- =====================================
+       SECCIÓN PRINCIPAL
+       - Contiene el input para ingresar número de cuenta
+       - Incluye el teclado numérico y los botones de acción
+  ===================================== -->
+  <main>
+    <div class="contenedor">
+      <!-- 🔹 Etiqueta para el input de número de cuenta -->
+      <label for="cuenta" style="color: #1F3F94;">Ingrese su numero de cuenta interna:</label>
+      
+      <!-- 🔹 Campo de texto donde se muestra el número (solo lectura) -->
+      <input type="text" id="cuenta" readonly maxlength="7" />
+
+      <!-- =====================================
+           TECLADO NUMÉRICO
+           - Cada botón llama a la función presionar() con el número correspondiente
+           - Botón "⌫" borra el último número ingresado
+      ===================================== -->
+      <div class="teclado">
+        <button onclick="presionar('1')">1</button>
+        <button onclick="presionar('2')">2</button>
+        <button onclick="presionar('3')">3</button><br/>
+        <button onclick="presionar('4')">4</button>
+        <button onclick="presionar('5')">5</button>
+        <button onclick="presionar('6')">6</button><br/>
+        <button onclick="presionar('7')">7</button>
+        <button onclick="presionar('8')">8</button>
+        <button onclick="presionar('9')">9</button><br/>
+        <button onclick="borrar()">⌫</button>
+        <button onclick="presionar('0')">0</button>
+      </div>
+
+      <!-- =====================================
+           BOTONES DE ACCIÓN
+           - "Aceptar": valida o procesa la consulta
+           - "Cancelar": regresa al menú principal
+      ===================================== -->
+      <div class="botones">
+        <button onclick="aceptar()">Aceptar</button>
+        <button onclick="cancelar()">Cancelar</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- =====================================
+       ARCHIVO JAVASCRIPT
+       - Contiene la lógica del teclado y validaciones
+  ===================================== -->
+  <script src="factura.js"></script>
+  
+  <!-- =====================================
+       MODAL DE MENSAJE
+       - Muestra advertencias o mensajes de error
+       - Tiene botón para cerrarlo
+  ===================================== -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <p id="modal-text">Mensaje de advertencia</p>
+      <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+  </div>
+</body>
+</html>

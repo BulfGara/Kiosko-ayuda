@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Detalle PQRS</title>
+  <link rel="stylesheet" href="pqrs.css" /> <!-- Se reutiliza el mismo CSS de PQRS -->
+</head>
+
+<center>
+<body>
+
+  <!-- ===========================
+       ENCABEZADO DE LA PÁGINA
+       Muestra el título principal
+  ============================ -->
+  <header>
+    <h1 style="color: #1F3F94;">Detalle del Radicado</h1>
+  </header>
+
+  <!-- ===========================
+       CONTENIDO PRINCIPAL
+       Contendrá los datos del radicado
+       (serán insertados dinámicamente
+       desde detalle.js)
+  ============================ -->
+  <main>
+    <div class="contenedor" id="info-pqrs">
+      <!-- Aquí se mostrará la información -->
+      <!-- El contenido real se carga con JavaScript (detalle.js) -->
+    </div>
+
+    <!-- ===========================
+         BOTONES DE ACCIÓN
+         - Volver al inicio
+         - Enviar por correo
+         - Imprimir la información
+    ============================ -->
+    <div class="botones">
+      <button onclick="window.location.href='index.html'">Volver al inicio</button>
+      <!-- Botón que lleva al usuario de nuevo a la pantalla principal -->
+
+      <button onclick="enviarPorCorreo()">Enviar por correo</button>
+      <!-- Llama a la función enviarPorCorreo() definida en detalle.js -->
+
+      <button onclick="window.print()">Imprimir</button>
+      <!-- Ejecuta la función nativa de imprimir del navegador -->
+    </div>
+  </main>
+
+  <!-- ===========================
+       SCRIPT DE FUNCIONALIDADES
+       detalle.js se encargará de:
+         ✔ Cargar los datos guardados en localStorage
+         ✔ Renderizar los detalles del radicado
+         ✔ Manejar la función de envío por correo
+  ============================ -->
+  <script src="detalle.js"></script>
+
+</body>
+</center>
+</html>

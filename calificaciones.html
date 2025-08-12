@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ================================
+       METADATOS Y CONFIGURACIÓN BÁSICA
+       - Codificación UTF-8 para caracteres especiales
+       - Título de la página
+       - Enlace al archivo de estilos específico de esta vista
+  =================================== -->
+  <meta charset="UTF-8" />
+  <title>Calificar Atención</title>
+  <link rel="stylesheet" href="calificaciones.css" />
+</head>
+
+<body>
+  <!-- ================================
+       ENCABEZADO DEL SITIO
+       - Contiene el logo de la empresa
+       - Incluye el título principal de la página
+  =================================== -->
+  <header class="encabezado">
+    <img src="img/logo.png" class="logo" alt="Logo" />
+    <h1 style="color: #1F3F94;">Califique Nuestro Servicio</h1>
+  </header>
+
+  <!-- ================================
+       SECCIÓN PRINCIPAL (TARJETA)
+       - Contiene el sistema de calificación
+       - Botones para enviar o cancelar
+  =================================== -->
+  <main class="tarjeta">
+    <!-- Mensaje de instrucción para el usuario -->
+    <p class="instruccion">Haz clic en las estrellas para calificar:</p>
+    
+    <!-- 🔹 CONTENEDOR DE ESTRELLAS -->
+    <!-- Cada span representa una estrella (5 en total) -->
+    <div class="estrellas" id="estrellas">
+      <span class="estrella">&#9733;</span><span class="estrella">&#9733;</span>
+      <span class="estrella">&#9733;</span><span class="estrella">&#9733;</span>
+      <span class="estrella">&#9733;</span>
+    </div>
+    
+    <!-- 🔹 TEXTO QUE MUESTRA EL VALOR DE LA CALIFICACIÓN -->
+    <!-- Por defecto: 0/5 hasta que el usuario seleccione -->
+    <div class="valor" id="valor">0/5</div>
+    
+    <!-- 🔹 BOTONES DE ACCIÓN -->
+    <!-- "Enviar" ejecuta la función aceptar() -->
+    <!-- "Cancelar" ejecuta la función cancelar() -->
+    <div class="botones">
+      <button onclick="aceptar()">Enviar Calificación</button>
+      <button onclick="cancelar()">Cancelar</button>
+    </div>
+  </main>
+
+  <!-- ================================
+       MODAL DE CONFIRMACIÓN
+       - Aparece al enviar la calificación
+       - Muestra un mensaje de agradecimiento
+  =================================== -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-contenido">
+      <h2>🎉 ¡Gracias por calificarnos!</h2>
+      <p>Tu opinión es muy valiosa para nosotros.</p>
+      <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- ================================
+       ARCHIVOS JAVASCRIPT
+       - Supabase: librería para conexión con la base de datos
+       - calificaciones.js: lógica del sistema de calificación
+  =================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="calificaciones.js"></script>
+
+</body>
+</html>
